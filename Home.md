@@ -35,7 +35,7 @@ dependencies {
 }
 ```
 
-## Features
+# Features
 
 This project is in early development, so there are some features that are not implemented yet.
 
@@ -50,6 +50,6 @@ If you have any suggestions, please contact me with an issue on GitHub: [Issues]
 - Basic Game Subcommands (/game start, /game stop, /game pause, /game resume)
 - Vault to save some data
 
-### Planned
+## Planned
 
 - Team Management
