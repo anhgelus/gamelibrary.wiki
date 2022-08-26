@@ -1,13 +1,11 @@
-# Home
-
-## Do you want to create some games?
+# Do you want to create some games?
 Creating games in Minecraft is fun, but it's hard to do it right.
 
 It's also very redundant, because you need to create a game engine, a team system, a game management system, and more.
 
 This is why I decided to create this project.
 
-## The Project
+# The Project
 
 GameLibrary is a Spigot game library to create games mode easier.
 
