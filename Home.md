@@ -41,13 +41,13 @@ This project is in early development, so there are some features that are not im
 
 If you have any suggestions, please contact me with an issue on GitHub: [Issues](https://github.com/anhgelus/gamelibrary/issues).
 
-- Game Management (start, stop, pause, resume)
-- Game Setup (win conditions, start conditions)
+- [Game Management](https://github.com/anhgelus/gamelibrary/wiki/Getting-Started#create-a-game) (start, stop, pause, resume)
+- [Game Setup](https://github.com/anhgelus/gamelibrary/wiki/Getting-Started#conditions) (win conditions, start conditions)
 - Config Management (configuration file made easier)
-- Message Management (configuration file to modify message)
+- [Message Management](https://github.com/anhgelus/gamelibrary/wiki/Custom-Messages) (configuration file to modify message)
 - Send Message to Player Helper (send message to player, colors, broadcasts, etc)
 - Custom Game Subcommands (/game something)
-- Basic Game Subcommands (/game start, /game stop, /game pause, /game resume)
+- [Basic Game Subcommands](https://github.com/anhgelus/gamelibrary/wiki/Getting-Started#register-commands) (/game start, /game stop, /game pause, /game resume)
 - Vault to save some data
 
 ## Planned
