@@ -45,7 +45,7 @@ If you have any suggestions, please contact me with an issue on GitHub: [Issues]
 - [Game Setup](https://github.com/anhgelus/gamelibrary/wiki/Getting-Started#conditions) (win conditions, start conditions)
 - Config Management (configuration file made easier)
 - [Message Management](https://github.com/anhgelus/gamelibrary/wiki/Custom-Messages) (configuration file to modify message)
-- Send Message to Player Helper (send message to player, colors, broadcasts, etc)
+- [Send Message to Player Helper](https://github.com/anhgelus/gamelibrary/wiki/Helpers#communications-with-the-players) (send message to player, colors, broadcasts, etc)
 - Custom Game Subcommands (/game something)
 - [Basic Game Subcommands](https://github.com/anhgelus/gamelibrary/wiki/Getting-Started#register-commands) (/game start, /game stop, /game pause, /game resume)
 - Vault to save some data
