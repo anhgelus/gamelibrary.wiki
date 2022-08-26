@@ -47,7 +47,7 @@ These methods have always 1 parameter:
 The main distinction between these methods are the color used.
 The suffix after the methods are just indicating the color used.
 
-For example, see the section [Communicate with one player]().
+For example, see the section [Communicate with one player](https://github.com/anhgelus/gamelibrary/wiki/Helpers#communicate-with-one-player).
 
 ## Change colors
 
