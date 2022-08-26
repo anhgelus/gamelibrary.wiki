@@ -29,7 +29,6 @@ SenderHelper.sendError(player, "Error!");
 // send a warning message to the player
 SenderHelper.sendWarning(player, "Warning!");
 
-
 // send an example message to the player
 SenderHelper.sendExample(player, "Example!");
 
