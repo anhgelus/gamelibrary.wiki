@@ -55,6 +55,29 @@ To parse these messages, you can use the static method `MessageManager::parseMes
 final String parsedMessage = MessageManager.parseMessage("Hey %player_name%, the game's name is %game_name%!", player, game);
 ```
 
-## Adding values
+## Adding custom replacer
 
-Adding custom values is not possible yet, but I'm working on it!
+To add custom replacer, you must create a new class who extends of the asbtract class MessageParser.
+
+In the method `parseMessage()`, you must put the logic of the parser. 
+You should not include the verification "if (message.contains(placeholder))" because the main parser do it for you.
+
+In the `super`, you must put the placeholder inside if you don't want to create a generic class, else you can add this parameters to the constructor of the class.
+
+:warning: Your custom replacer arrive after the base parser!
+
+After creating this class, you can now register in the MessageManager with the static method `MessageManager::addCustomMessageParser(parser)`.
+
+```java
+class GameStateParser extends MessageParser {
+  public MessageParser() {
+    super("%game_state%")
+  }
+  public String parseMessage(String message, Player player, Game game) {
+    message.replace("%game_state%", game.getEngine().getState().toString());
+  }
+}
+```
+```java
+MessageManager.addCustomMessageParsers(new GameStateParser());
+```
