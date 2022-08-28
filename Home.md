@@ -49,7 +49,9 @@ If you have any suggestions, please contact me with an issue on GitHub: [Issues]
 - Custom Game Subcommands (/game something)
 - [Basic Game Subcommands](https://github.com/anhgelus/gamelibrary/wiki/Getting-Started#register-commands) (/game start, /game stop, /game pause, /game resume)
 - Vault to save some data
+- Useful serializer
+- Team Managment
 
 ## Planned
 
-- Team Management
+- Chronometer
