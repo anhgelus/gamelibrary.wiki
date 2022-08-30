@@ -1,8 +1,6 @@
-# Creation of commands
-
 Creating commands is very easy in GameLibrary because two classes help you to make this creation easier : `GeneralCommands` and `Subcommand`.
 
-## Creating a basic command
+# Creating a basic command
 
 To create a basic command, you must create a class who extends of the class `GeneralCommands`.
 
@@ -24,7 +22,7 @@ class CustomCommands extends GeneralCommands {
 
 The list of Subcommand is not required if you don't want to create subcommands for your command.
 
-### Case "no subcommands"
+## Case "no subcommands"
 
 If you're in this case, put `null` into and do not use the method `command(player, args)`: it's useless for you.
 
@@ -39,7 +37,7 @@ This method is used by default when there are no arguments.
 
 You must put the logic of your command here.
 
-## Create Subcommands
+# Create Subcommands
 
 To create subcommands, you must create a class who extends of the class `Subcommand`.
 
@@ -71,7 +69,7 @@ Example: `/customcommand <identifier> <args[1]> <args[2]>`
 
 After putting the logic inside the method, the subcommand is ready to be registered!
 
-## Create a command with subcommands
+# Create a command with subcommands
 
 Here, we'll not speak about the creation of the basic command. 
 See [Creating a basic command](#creating-a-basic-command) if you want to know how to create a basic command.
@@ -108,7 +106,7 @@ protected boolean command(Player player, String[] args) {
 
 Here it will send a warning to the player if the subcommand do not work.
 
-## Register the commands
+# Register the commands
 
 To register the command, you just need to use the classic way to implements the command.
 
