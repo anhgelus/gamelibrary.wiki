@@ -126,3 +126,32 @@ getCommand("customcommand").setExecutor(new CustomCommand(list));
 ```
 
 And don't forget to put it inside your plugin.yml file!
+
+# Register custom game subcommands
+
+You can add more subcommands to the game command (`/game`).
+
+First, you need to create subcommands and put your logic inside.
+
+Secondly, register it with the GameCommandManager's method `GameCommandManager::registerSubcommand(subcommand)`
+- `subcommand`: subcommand of the game command
+
+```java
+class StateSubcommand extends Subcommand {
+  public MySubcommand(GameProperties properties) {
+    super("state", "See the state of the game", properties);
+  }
+  
+  @Override
+  public boolean onCommand(Player player, String[] args) {
+    // logic of the subcommand here
+    return true;
+  }
+}
+```
+
+```java
+// file were you have a game instance
+final GameCommandManager gameCmdManager = game.getCommandManager();
+gameCmdManager.registerSubcommand(new StateSubcommand(game.getProperties()));
+```
