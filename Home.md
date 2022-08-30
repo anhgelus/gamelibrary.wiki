@@ -52,7 +52,7 @@ If you have any suggestions, please contact me with an issue on GitHub: [Issues]
 - Useful serializer
 - Team Managment
 - Chronometer
-- Simplified Command Creation
+- [Simplified Command Creation](https://github.com/anhgelus/gamelibrary/wiki/Commands)
 - Team Commands (/team create, /team join, /team leave, /team list)
 
 ## Planned
