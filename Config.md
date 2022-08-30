@@ -4,7 +4,7 @@ The configuration file is very important to customize the plugin.
 
 In GameLibrary, there is two class who helps creating a configuration file: `Config` and `ConfigAPI`.
 
-## Setup the system
+# Setup the system
 
 To setup the system, you must create a new instance of `ConfigAPI`.
 Personally, I put it into a private static variable with a getter to have access to this in other class.
@@ -20,7 +20,7 @@ class MyPlugin extends JavaPlugin {
 }
 ```
 
-## Create a config
+# Create a config
 
 To create a config, you must create the base file inside the `resources` folder of your project.
 If you do not create this, the `ConfigAPI` will throw a `NullPointerException` when you'll try to access to this file.
