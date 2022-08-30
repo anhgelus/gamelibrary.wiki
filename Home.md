@@ -51,7 +51,11 @@ If you have any suggestions, please contact me with an issue on GitHub: [Issues]
 - Vault to save some data
 - Useful serializer
 - Team Managment
+- Chronometer
+- Simplified Command Creation
+- Team Commands (/team create, /team join, /team leave, /team list)
 
 ## Planned
 
-- Chronometer
+- TabCompleter for Team Subcommands
+- TabCompleter for Game Subcommands
