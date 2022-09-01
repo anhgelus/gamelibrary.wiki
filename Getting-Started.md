@@ -81,13 +81,17 @@ engine.setStartConditions(new SConditions());
 engine.setGeneralConditions(new GConditions());
 ```
 
-## Register commands
-Before starting the game, you must register the game commands.
+## Register commands and autocomplete
+Before starting the game, you must register the game commands and the tab completer.
 
 ```java
 final GameCommandManager manager = game.getCommandManager();
 
-getCommand("game").setExecutor(manager.registerGameCommand());
+final PluginCommand gameCommand = getCommand("game");
+if (game != null) {
+  gameCommand.setExecutor(manager.registerGameCommand());
+  gameCommand.setTabCompleter(manager.registerGameTabCompleter());
+}
 ```
 
 When the tab completer is created, you will be register the tab completions. 
