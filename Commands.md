@@ -1,4 +1,4 @@
-Creating commands is very easy in GameLibrary because two classes help you to make this creation easier : `GeneralCommands` and `Subcommand`.
+Creating commands is very easy in GameLibrary because three classes help you to make this creation easier : `GeneralCommand`, `Subcommand` and `GeneralTabCompleter`.
 
 # Creating a basic command
 
@@ -7,7 +7,7 @@ To create a basic command, you must create a class who extends of the class `Gen
 Implements the method and create the constructor.
 
 ```java
-class CustomCommands extends GeneralCommands {
+class CustomCommands extends GeneralCommand {
   public CustomCommands(List<Subcommand> subcommands) {
     super(subcommands); // if you don't want to use subcommands, put null here and remove the parameter in the constructor
   }
@@ -86,7 +86,7 @@ See [Creating a basic command](#creating-a-basic-command) if you want to know ho
 
 When you create your class, do not remove the parameters in the `constructor` and the variable in the `super`.
 ```java
-class CustomCommands extends GeneralCommands {
+class CustomCommands extends GeneralCommand {
   public CustomCommands(List<Subcommand> subcommands) {
     super(subcommands);
   }
@@ -136,6 +136,54 @@ getCommand("customcommand").setExecutor(new CustomCommand(list));
 ```
 
 And don't forget to put it inside your plugin.yml file!
+
+# Create tab completer
+
+:warning: It only works with commands with subcommands!
+
+To create a tab completer, you need to create a new class who extends of `GeneralTabCompleter`.
+```java
+class CustomCommandCompleter extends GeneralTabCompleter {
+  public CustomCommands(List<Subcommand> subcommands) {
+    super(subcommands);
+  }
+  
+  @Override
+  protected List<String> complete(Player player, Subcommand subcommand, String[] args) {
+    return null;
+  }
+}
+```
+
+The method `complete(player, subcommand, args)` is called when the player hits the button tab when he wants to autocomplete its command.
+
+## Complete automatically
+
+If you want to complete its command automatically, return `onSubcommand(player, subcommand, args)`: it'll complete automatically with the subcommands' information.
+```java
+@Override
+protected List<String> complete(Player player, Subcommand subcommand, String[] args) {
+  return onSubcommand(player, subcommand, args);
+}
+```
+
+## Complete manually
+
+If you don't want to complete automatically, you can put your logic inside this method.
+It's the same logic as the Spigot's `TabCompleter::onTabComplete(sender, command, alias, args)`.
+
+:warning: This method is called only when a subcommand is found! So you can't modify the first autocomplete.
+
+## Register tab completer
+
+To register it, just register a new instance of your class with the method `PluginCommand::setTabCompleter(completer)`.
+```java
+// inside the main file
+final List<Subcommand> list = new ArrayList();
+list.add(new MySubcommand());
+
+getCommand("customcommand").setTabCompleter(new CustomCommandCompleter(list));
+```
 
 # Register custom game subcommands
 
