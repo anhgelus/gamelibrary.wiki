@@ -50,7 +50,7 @@ If you have any suggestions, please contact me with an issue on GitHub: [Issues]
 - [Basic Game Subcommands](https://github.com/anhgelus/gamelibrary/wiki/Getting-Started#register-commands) (/game start, /game stop, /game pause, /game resume)
 - Vault to save some data
 - Useful serializer
-- Team Managment
+- [Team Managment](https://github.com/anhgelus/gamelibrary/wiki/Teams)
 - Chronometer
 - [Simplified Command Creation](https://github.com/anhgelus/gamelibrary/wiki/Commands)
 - Team Commands (/team create, /team join, /team leave, /team list)
