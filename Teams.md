@@ -42,6 +42,7 @@ This team is registered but you can register it by using the method `TeamManager
 ## TeamManager's methods
 
 - `TeamManager::saveTeam(team)` - Save a team inside the config (`team`: team to save)
+- `TeamManager::loadTeams(registerIt)` - Load every team from the config (`registerIt`: if true, register every team)
 - `TeamManager::isRegistered(team)` - Check if a team is registered (`team`: team to check)
 - `TeamManager::hasTeam(player)` - Check if a player has a team (`player`: player to check)
 - `TeamManager::getTeam(name|uuid|player)` - Get the team with the name or uuid or player (`name|uuid|player`: obvious)
