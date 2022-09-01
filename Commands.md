@@ -57,17 +57,27 @@ class MySubcommand extends Subcommand {
     // logic of the subcommand here
     return false;
   }
+
+  @Override
+  public List<String> getTabCompleter(Player player, String[] args) {
+    return null;
+  }
 }
 ```
 
 The method `onCommand` is called when the player want to use this.
 In this example, it's when the player use `/customcommand my`.
 
+The method `getTabCompleter` is called when the player hits the tab button to autocomplete its command.
+You must return a list of string containing the auto completed values or null if there are nothing to return.
+It's like the interface `TabCompleter` of Spigot.
+In this example, we return null because there are nothing to place after the `my`.
+
 The first key in `args` is the identifier of the subcommand.
 After this, it's the spigot's basic args.
 Example: `/customcommand <identifier> <args[1]> <args[2]>`
 
-After putting the logic inside the method, the subcommand is ready to be registered!
+After putting the logic inside the method and complete the method `getTabCompleter`, the subcommand is ready to be registered!
 
 # Create a command with subcommands
 
@@ -133,7 +143,9 @@ You can add more subcommands to the game command (`/game`).
 
 First, you need to create subcommands and put your logic inside.
 
-Secondly, register it with the GameCommandManager's method `GameCommandManager::registerSubcommand(subcommand)`
+Secondly, put the tab autocomplete inside `getTabCompleter`.
+
+Thirdly, register it with the GameCommandManager's method `GameCommandManager::registerSubcommand(subcommand)`
 - `subcommand`: subcommand of the game command
 
 ```java
@@ -146,6 +158,11 @@ class StateSubcommand extends Subcommand {
   public boolean onCommand(Player player, String[] args) {
     // logic of the subcommand here
     return true;
+  }
+
+  @Override
+  public List<String> getTabCompleter(Player player, String[] args) {
+    return null;
   }
 }
 ```
