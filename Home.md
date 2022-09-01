@@ -37,8 +37,6 @@ dependencies {
 
 # Features
 
-This project is in early development, so there are some features that are not implemented yet.
-
 If you have any suggestions, please contact me with an issue on GitHub: [Issues](https://github.com/anhgelus/gamelibrary/issues).
 
 - [Game Management](https://github.com/anhgelus/gamelibrary/wiki/Getting-Started#create-a-game) (start, stop, pause, resume)
