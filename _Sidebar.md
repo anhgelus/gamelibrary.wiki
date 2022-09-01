@@ -1,13 +1,13 @@
-[Home](https://github.com/anhgelus/gamelibrary/wiki)
+## [Home](https://github.com/anhgelus/gamelibrary/wiki)
 
-[Getting Started](https://github.com/anhgelus/gamelibrary/wiki/Getting-Started)
+## [Getting Started](https://github.com/anhgelus/gamelibrary/wiki/Getting-Started)
 
-[Commands](https://github.com/anhgelus/gamelibrary/wiki/Commands)
+## [Commands](https://github.com/anhgelus/gamelibrary/wiki/Commands)
 
-[Teams](https://github.com/anhgelus/gamelibrary/wiki/Teams)
+### [Teams](https://github.com/anhgelus/gamelibrary/wiki/Teams)
 
-[Config](https://github.com/anhgelus/gamelibrary/wiki/Config)
+### [Config](https://github.com/anhgelus/gamelibrary/wiki/Config)
 
-[Custom Messages](https://github.com/anhgelus/gamelibrary/wiki/Custom-Messages)
+### [Custom Messages](https://github.com/anhgelus/gamelibrary/wiki/Custom-Messages)
 
-[Helpers](https://github.com/anhgelus/gamelibrary/wiki/Helpers)
+### [Helpers](https://github.com/anhgelus/gamelibrary/wiki/Helpers)
