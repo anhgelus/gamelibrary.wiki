@@ -88,7 +88,7 @@ Before starting the game, you must register the game commands and the tab comple
 final GameCommandManager manager = game.getCommandManager();
 
 final PluginCommand gameCommand = getCommand("game");
-if (game != null) {
+if (gameCommand != null) {
   gameCommand.setExecutor(manager.registerGameCommand());
   gameCommand.setTabCompleter(manager.registerGameTabCompleter());
 }
