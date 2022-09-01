@@ -54,8 +54,10 @@ If you have any suggestions, please contact me with an issue on GitHub: [Issues]
 - Chronometer
 - [Simplified Command Creation](https://github.com/anhgelus/gamelibrary/wiki/Commands)
 - Team Commands (/team create, /team join, /team leave, /team list)
+- Simplified Tab Completer Creation
+- TabCompleter for Team Subcommands
+- TabCompleter for Game Subcommands
 
 ## Planned
 
-- TabCompleter for Team Subcommands
-- TabCompleter for Game Subcommands
+- Updated wiki ?
