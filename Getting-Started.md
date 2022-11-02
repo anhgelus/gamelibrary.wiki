@@ -8,7 +8,8 @@ Install the plugin with Gradle:
 ```gradle
 repositories {
     maven {
-        url 'https://jitpack.io'
+        name = 'jitpack'
+        url = 'https://jitpack.io'
     }
 }
 ```
