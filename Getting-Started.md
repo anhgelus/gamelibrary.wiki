@@ -90,7 +90,7 @@ final GameCommandManager manager = game.getCommandManager();
 
 final PluginCommand gameCommand = getCommand("game");
 if (gameCommand != null) {
-  gameCommand.setExecutor(manager.registerGameCommand());
+  gameCommand.setExecutor(manager.registerGameCommands());
   gameCommand.setTabCompleter(manager.registerGameTabCompleter());
 }
 ```
