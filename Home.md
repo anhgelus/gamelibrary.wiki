@@ -16,7 +16,7 @@ not cool when the game is competitive.
 ## Installation
 To install GameLibrary, you just need to put the jar file in your "plugins" folder.
 
-You can download it from [GitHub](https://github.com/anhgelus/gamelibrary/releases/latest).
+You can download it from [GitHub](https://github.com/anhgelus/gamelibrary/releases/latest) or from [Modrinth](https://modrinth.com/plugin/gamelibrary).
 
 ### Development
 Install the plugin with Gradle:
@@ -24,7 +24,8 @@ Install the plugin with Gradle:
 ```gradle
 repositories {
     maven {
-        url 'https://jitpack.io'
+        name = 'hitpack'
+        url = 'https://jitpack.io'
     }
 }
 ```
