@@ -24,7 +24,7 @@ Install the plugin with Gradle:
 ```gradle
 repositories {
     maven {
-        name = 'hitpack'
+        name = 'jitpack'
         url = 'https://jitpack.io'
     }
 }
